@@ -28,7 +28,8 @@ wheels/
 *.ipynb_checkpoints/
 
 # Models
-models/*.pkl
+# Note: .pkl files are now tracked by Git LFS (see .gitattributes)
+# models/*.pkl  # Commented out - now using Git LFS
 models/*.h5
 models/*.joblib
 
