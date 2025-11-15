@@ -1,0 +1,31 @@
+{
+  "models": {
+    "random_forest": {
+      "filename": "random_forest_model.pkl",
+      "algorithm": "Random Forest",
+      "n_estimators": 100,
+      "training_samples": 8000,
+      "accuracy": 0.8805
+    },
+    "logistic_regression": {
+      "filename": "logistic_regression_model.pkl",
+      "algorithm": "Logistic Regression",
+      "max_iter": 1000,
+      "training_samples": 8000,
+      "accuracy": 0.6505
+    },
+    "svm": {
+      "filename": "svm_model.pkl",
+      "algorithm": "Support Vector Machine",
+      "kernel": "rbf",
+      "training_samples": 8000,
+      "accuracy": 0.915
+    }
+  },
+  "dataset": {
+    "filename": "large_synthetic_dataset.csv",
+    "n_samples": 10000,
+    "n_features": 20,
+    "n_classes": 3
+  }
+}
